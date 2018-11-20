@@ -1,4 +1,4 @@
-# 2 to 5 Events: 10000-20000. 
+# 2 to 5 Events: 10000-20000 
 
 	General events: 10001-20001 
 
@@ -13,7 +13,7 @@
 * **CE.20030**		5 years keystone event
 
 
-# 6 to 9 Events: 20000-30000. 
+# 6 to 9 Events: 20000-30000
 
 	General events: 20001-22000 
 
@@ -33,7 +33,7 @@
 
 	Heritage events: 29001-30000
 
-# 10 to 14 Events: 30001-40000. 
+# 10 to 14 Events: 30001-40000
 
 	General events: 30001-32000 
 
@@ -54,7 +54,7 @@
 	Heritage events: 39001-40000
 
 
-# 14 to 16 Events: 40001-50000.
+# 14 to 16 Events: 40001-50000
  
 	General events: 40001-42000 
 
@@ -68,4 +68,4 @@
 
 	Learning events: 46001-47000 
 
-Ambition related Events: 50000-60000.
+# Ambition related Events: 50000-60000
