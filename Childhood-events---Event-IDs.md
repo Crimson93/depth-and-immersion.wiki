@@ -1,71 +1,73 @@
 # 2 to 5 Events: 10000-20000 
 
-	General events: 10001-20001 
+	General events: 10000-19999 
 
 ## Specific eventcodes:
 
-* **CE.20000**		Hidden trigger for "scared sleeping alone event"
-* **CE.20001**		Scared sleeping alone event
-* **CE.20010**		Hidden trigger for "scared of ghosts event"
-* **CE.20011**		Child if scared of ghosts event
-* **CE.20020**		Hidden trigger for "share toys event"
-* **CE.20021**		Share toys event
-* **CE.20030**		5 years keystone event
+* **CE.10000**		Hidden trigger for "scared sleeping alone event"
+* **CE.10001**		Scared sleeping alone event
+* **CE.10010**		Hidden trigger for "scared of ghosts event"
+* **CE.10011**		Child is scared of ghosts event
+* **CE.10020**		Hidden trigger for "share toys event"
+* **CE.10021**		Share toys event
+* **CE.10030**		Hidden trigger for "Child breaks something while playing with toys" event
+* **CE.10031**		"Child breaks something while playing with toys" event
+* **CE.19001**		5 years keystone event
 
 
-# 6 to 9 Events: 20000-30000
+# 6 to 9 Events: 20000-29999
 
-	General events: 20001-22000 
+	General events: 20000-21999 
 
-	Etiquette events: 22001-23000
+	Etiquette events: 22000-22999
 
-	Humility events: 23001-24000
+	Humility events: 23000-23999
 
-	Pride events: 24001-25000
+	Pride events: 24000-24999
 
-	Struggle events: 25001-26000
+	Struggle events: 25000-25999
 
-	Duty events: 26001-27000
+	Duty events: 26000-26999
 
-	Thrift events: 27001-28000
+	Thrift events: 27000-27999
 
-	Faith events: 28001-29000
+	Faith events: 28000-28999
 
-	Heritage events: 29001-30000
+	Heritage events: 29000-29999
 
-# 10 to 14 Events: 30001-40000
+# 10 to 14 Events: 30000-39999
 
-	General events: 30001-32000 
+	General events: 30000-31999 
 
-	Etiquette events: 32001-33000
+	Etiquette events: 32000-32999
 
-	Humility events: 33001-34000
+	Humility events: 33000-33999
 
-	Pride events: 34001-35000
+	Pride events: 34000-34999
 
-	Struggle events: 35001-36000
+	Struggle events: 35000-35999
 
-	Duty events: 36001-37000
+	Duty events: 36000-36999
 
-	Thrift events: 37001-38000
+	Thrift events: 37000-37999
 
-	Faith events: 38001-39000
+	Faith events: 38000-38999
 
-	Heritage events: 39001-40000
+	Heritage events: 39000-39999
 
 
-# 14 to 16 Events: 40001-50000
+# 14 to 16 Events: 40000-49999
  
-	General events: 40001-42000 
+	General events: 40000-41999 
 
-	Diplomacy events: 42001-43000 
+	Diplomacy events: 42000-42999 
 
-	Martial events: 43001-44000 
+	Martial events: 43000-43999 
 
-	Stewardship events: 44001-45000 
+	Stewardship events: 44000-44999 
 
-	Intrigue events: 45001-46000 
+	Intrigue events: 45000-45999 
 
-	Learning events: 46001-47000 
+	Learning events: 46000-46999 
 
 # Ambition related Events: 50000-60000
