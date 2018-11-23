@@ -35,9 +35,11 @@
 
 	Heritage events: 29000-29999
 
-# 10 to 14 Events: 30000-39999
+# 9 to 11 Events: 30000-39999
 
-	General events: 30000-31999 
+	General events: 30000-30999
+
+        Trait Events: 30999-31999
 
 	Etiquette events: 32000-32999
 
@@ -56,7 +58,7 @@
 	Heritage events: 39000-39999
 
 
-# 14 to 16 Events: 40000-49999
+# 12 to 15 Events: 40000-49999
  
 	General events: 40000-41999 
 
