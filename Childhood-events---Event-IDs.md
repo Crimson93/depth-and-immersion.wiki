@@ -39,7 +39,7 @@
 
 	General events: 30000-30999
 
-        Trait Events: 30999-31999
+Trait Events: 30999-31999
 
 	Etiquette events: 32000-32999
 
