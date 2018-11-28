@@ -1,0 +1,3 @@
+The childhood mod primarily uses ping events to set up each event.
+
+The event first fires for the child, so as to add any variables or flags involved, and then pings to either the guardian or the father. The advantage of this is that the actual event that fires for the guardian or the father can then easily reference the child through the use of the <FROM> scope. This can also be used for localization, to easily refer to the child in question!
